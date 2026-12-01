@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37023/Shadow.ipa"
   },
   "beta": {
-    "build": 37029,
-    "version": "13.2-2.4.0",
-    "title": "Shadow 2.4.0",
-    "notes": "• В сети по активности — у того, кто скрыл время захода, загорается «в сети» и зелёная точка на 5 минут, когда он пишет, читает, печатает или записывает голосовое (Сохранение)",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37029",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37029/Shadow.ipa"
+    "build": 37031,
+    "version": "13.2-2.4.1",
+    "title": "Shadow 2.4.1",
+    "notes": "• В сети по активности — у того, кто скрыл время захода, загорается «в сети» и зелёная точка, когда он пишет, читает, печатает или записывает голосовое; сколько держать точку — на выбор, от 30 секунд до 5 минут (Сохранение)",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37031",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37031/Shadow.ipa"
   }
 }
