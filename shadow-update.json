@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37023/Shadow.ipa"
   },
   "beta": {
-    "build": 37026,
-    "version": "13.2-2.3.3",
-    "title": "Shadow 2.3.3",
-    "notes": "• Исправлено: скопированный файл (Word, PDF, архив и т. п.) теперь вставляется в поле сообщения и отправляется документом — после подтверждения",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37026",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37026/Shadow.ipa"
+    "build": 37029,
+    "version": "13.2-2.4.0",
+    "title": "Shadow 2.4.0",
+    "notes": "• В сети по активности — у того, кто скрыл время захода, загорается «в сети» и зелёная точка на 5 минут, когда он пишет, читает, печатает или записывает голосовое (Сохранение)",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37029",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37029/Shadow.ipa"
   }
 }
