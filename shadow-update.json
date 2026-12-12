@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37031/Shadow.ipa"
   },
   "beta": {
-    "build": 38449,
-    "version": "13.5-2.5.0",
-    "title": "Shadow 2.5.0",
-    "notes": "• Основа обновлена до Telegram 13.5: свайп между вкладками, новый экран «Поделиться» и расшифровка голосовых прямо на телефоне",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38449",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38449/Shadow.ipa"
+    "build": 38450,
+    "version": "13.5-2.6.0",
+    "title": "Shadow 2.6.0",
+    "notes": "• Ускорение отправки медиа — альбомы и видео грузятся крупными частями, в несколько потоков, а файлы одного альбома — по нескольку сразу; по умолчанию выключено, включить можно в настройках (Кастомизация → Медиа и камера)",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38450",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38450/Shadow.ipa"
   }
 }
