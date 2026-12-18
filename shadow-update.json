@@ -1,19 +1,19 @@
 {
   "enabled": true,
-  "build": 37031,
-  "version": "13.2-2.4.1",
-  "title": "Shadow 2.4.1",
-  "notes": "• В сети по активности — у того, кто скрыл время захода, загорается «в сети» и зелёная точка, когда он пишет, читает, печатает или записывает голосовое; сколько держать точку — на выбор, от 30 секунд до 5 минут (Сохранение)\n• Исправлено: скопированный файл (Word, PDF, архив и т. п.) теперь вставляется в поле сообщения и отправляется документом — после подтверждения",
-  "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37031",
+  "build": 38466,
+  "version": "13.5-2.7.1",
+  "title": "Shadow 2.7.1",
+  "notes": "• Исправлено: кнопка «Кружок» при просмотре видео теперь справа, если ничего не выбрано, и не закрывает счётчик или камеру.",
+  "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38466",
   "minimum_build": 0,
-  "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37031/Shadow.ipa",
+  "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa",
   "stable": {
-    "build": 37031,
-    "version": "13.2-2.4.1",
-    "title": "Shadow 2.4.1",
-    "notes": "• В сети по активности — у того, кто скрыл время захода, загорается «в сети» и зелёная точка, когда он пишет, читает, печатает или записывает голосовое; сколько держать точку — на выбор, от 30 секунд до 5 минут (Сохранение)\n• Исправлено: скопированный файл (Word, PDF, архив и т. п.) теперь вставляется в поле сообщения и отправляется документом — после подтверждения",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-37031",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-37031/Shadow.ipa"
+    "build": 38466,
+    "version": "13.5-2.7.1",
+    "title": "Shadow 2.7.1",
+    "notes": "• Исправлено: кнопка «Кружок» при просмотре видео теперь справа, если ничего не выбрано, и не закрывает счётчик или камеру.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38466",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa"
   },
   "beta": {
     "build": 38464,
