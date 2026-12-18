@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa"
   },
   "beta": {
-    "build": 38464,
-    "version": "13.5-2.7.0",
-    "title": "Shadow 2.7.0",
-    "notes": "• Кнопка «Прочитать на сервере на всех аккаунтах» (Shadow → Кастомизация → Кнопки шапки)\n• Исправлено: видео можно отправить кружком из галереи без переключения в GIF\n• Исправлено: предупреждение перед сторис учитывает выбранный аккаунт; отмена не открывает сторис\n• Исправлено: лента сохраняет фильтры для альбомов и не теряет посты с одинаковым временем\n• Исправлено: прочтение на сервере для выбранного аккаунта не блокирует экран в ожидании сети",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38464",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38464/Shadow.ipa"
+    "build": 38468,
+    "version": "13.5-2.7.2",
+    "title": "Shadow 2.7.2",
+    "notes": "• Исправлено: обработка перетаскивания документов в поле ввода",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38468",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38468/Shadow.ipa"
   }
 }
