@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa"
   },
   "beta": {
-    "build": 38468,
-    "version": "13.5-2.7.2",
-    "title": "Shadow 2.7.2",
-    "notes": "• Исправлено: обработка перетаскивания документов в поле ввода",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38468",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38468/Shadow.ipa"
+    "build": 38469,
+    "version": "13.5-2.8.0",
+    "title": "Shadow 2.8.0",
+    "notes": "• Уведомления через собственный сервер: укажите адрес сервера, и Shadow будет получать уведомления о сообщениях (Shadow → Разное → Диагностика push)",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38469",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38469/Shadow.ipa"
   }
 }
