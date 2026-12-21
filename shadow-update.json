@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa"
   },
   "beta": {
-    "build": 38472,
-    "version": "13.5-2.9.0",
-    "title": "Shadow 2.9.0",
-    "notes": "• Автообновление может ставить сборку с расширением уведомлений: при уведомлениях через собственный сервер вместо «Новое сообщение» виден текст сообщения. Нужен отдельный профиль для расширения (Shadow → Разное → Автообновление → Профиль NotificationService)",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38472",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38472/Shadow.ipa"
+    "build": 38473,
+    "version": "13.5-2.9.1",
+    "title": "Shadow 2.9.1",
+    "notes": "• Исправлено: основной Shadow.ipa включает расширение уведомлений. Автообновление проверяет оба профиля и предупреждает, если расширение недоступно.\n• Исправлено: через свой сервер обычные сообщения попадают в обработчик Telegram. Превью учитывают настройки приватности и тип вложения.\n• Исправлено: в «Разное → Диагностика push» видны окружение APNs, совместимость подписей и причина показа заглушки.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38473",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38473/Shadow.ipa"
   }
 }
