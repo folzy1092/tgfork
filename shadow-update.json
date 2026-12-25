@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38466/Shadow.ipa"
   },
   "beta": {
-    "build": 38474,
+    "build": 38475,
     "version": "13.5-2.9.2",
     "title": "Shadow 2.9.2",
-    "notes": "• Исправлено: голосовые и кружки отображаются коротко, с длительностью при наличии, а стикеры подписываются на языке Telegram без лишнего текста и эмодзи.\n• Исправлено: улучшена передача аватарок в системные уведомления и диагностика разрешения Communication Notifications.\n• Исправлено: сервер уведомлений может переключать компактный формат, не получая доступ к сообщениям.",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38474",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38474/Shadow.ipa"
+    "notes": "• Снег на фоне переписки. Эффект приостанавливается при энергосбережении и при включённом «Уменьшении движения» (Shadow → Кастомизация → Чаты и звонки → Снег в чатах)\n• Исправлено: вместо отдельной ленты Shadow используется штатная вкладка «Новости» Telegram, когда она доступна.\n• Исправлено: при импорте настроек исходный файл в чате или «Файлах» сохраняется.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38475",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38475/Shadow.ipa"
   }
 }
