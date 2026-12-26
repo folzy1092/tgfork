@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38475/Shadow.ipa"
   },
   "beta": {
-    "build": 38477,
-    "version": "13.5-2.9.3",
-    "title": "Shadow 2.9.3",
-    "notes": "• Исправлено: снег теперь идёт на всех экранах приложения, а его интенсивность можно выбрать в разделе «Чаты и звонки».",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38477",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38477/Shadow.ipa"
+    "build": 38479,
+    "version": "13.5-2.10.0",
+    "title": "Shadow 2.10.0",
+    "notes": "• Введите 🎲 или «удиви меня», чтобы увидеть три фишки дня. Каждый день подборка меняется. (Настройки → Shadow → Поиск)\n• Ищите настройки по 17 эмодзи. Например, 👻 находит «Режим призрака», ❄️ — снег, 📎 — меню скрепки. (Настройки → Shadow → Поиск)\n• Исправлено: поиск Shadow находит «Призрак» даже по «ghbphfr» и «prizrak».",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38479",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38479/Shadow.ipa"
   }
 }
