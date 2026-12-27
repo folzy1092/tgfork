@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38479/Shadow.ipa"
   },
   "beta": {
-    "build": 38479,
-    "version": "13.5-2.10.0",
-    "title": "Shadow 2.10.0",
-    "notes": "• Введите 🎲 или «удиви меня», чтобы увидеть три фишки дня. Каждый день подборка меняется. (Настройки → Shadow → Поиск)\n• Ищите настройки по 17 эмодзи. Например, 👻 находит «Режим призрака», ❄️ — снег, 📎 — меню скрепки. (Настройки → Shadow → Поиск)\n• Исправлено: поиск Shadow находит «Призрак» даже по «ghbphfr» и «prizrak».",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38479",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38479/Shadow.ipa"
+    "build": 38481,
+    "version": "13.5-2.10.1",
+    "title": "Shadow 2.10.1",
+    "notes": "• Исправлено: снег появляется сразу после включения и восстанавливается после смены экрана; при энергосбережении эффект остается видимым с меньшей интенсивностью. Уменьшение движения по-прежнему отключает анимацию.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38481",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38481/Shadow.ipa"
   }
 }
