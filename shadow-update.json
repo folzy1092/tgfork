@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38481/Shadow.ipa"
   },
   "beta": {
-    "build": 38481,
-    "version": "13.5-2.10.1",
-    "title": "Shadow 2.10.1",
-    "notes": "• Исправлено: снег появляется сразу после включения и восстанавливается после смены экрана; при энергосбережении эффект остается видимым с меньшей интенсивностью. Уменьшение движения по-прежнему отключает анимацию.",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38481",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38481/Shadow.ipa"
+    "build": 38482,
+    "version": "13.5-2.10.2",
+    "title": "Shadow 2.10.2",
+    "notes": "• Исправлено: снежинки падают плавно с разной скоростью и больше не выстраиваются лесенкой.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38482",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38482/Shadow.ipa"
   }
 }
