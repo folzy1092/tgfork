@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38481/Shadow.ipa"
   },
   "beta": {
-    "build": 38482,
-    "version": "13.5-2.10.2",
-    "title": "Shadow 2.10.2",
-    "notes": "• Исправлено: снежинки падают плавно с разной скоростью и больше не выстраиваются лесенкой.",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38482",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38482/Shadow.ipa"
+    "build": 38483,
+    "version": "13.5-2.10.3",
+    "title": "Shadow 2.10.3",
+    "notes": "• Исправлено: снежинки падают мягче и медленно вращаются, а мелкие снежинки движутся спокойнее.\n• Исправлено: экран обновления показывает передачу файла в iOS, а журнал помогает определить, на каком этапе остановилась установка.",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38483",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38483/Shadow.ipa"
   }
 }
