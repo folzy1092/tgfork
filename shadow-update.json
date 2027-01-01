@@ -16,11 +16,11 @@
     "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38481/Shadow.ipa"
   },
   "beta": {
-    "build": 38485,
+    "build": 38488,
     "version": "13.5-2.10.5",
     "title": "Shadow 2.10.5",
-    "notes": "• Исправлено: при закрытии записи кружка приложение могло зависнуть из-за повторной остановки камеры.",
-    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38485",
-    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38485/Shadow.ipa"
+    "notes": "• Исправлено: экран «Доступ ограничен» снова показывается устройствам не из списка",
+    "url": "https://github.com/folzy1092/tgfork/releases/tag/build-38488",
+    "ipa_url": "https://github.com/folzy1092/tgfork/releases/download/build-38488/Shadow.ipa"
   }
 }
